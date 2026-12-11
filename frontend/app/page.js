@@ -11,6 +11,7 @@ import Footer from "./components/Footer"
 import LetsGetInTouch from "./components/LetsGetInTouch"
 import { useScrollAnimation } from "./lib/useScrollAnimation";
 import { useEffect } from "react";
+import PromotionPopup from "./components/PromotionPopup";
 
 export default function Home() {
   const isVisible = useScrollAnimation();
@@ -23,9 +24,13 @@ export default function Home() {
     window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
   }, []);
 
-  return (
-    <>
-      <Header />
+ return (
+  <>
+    <PromotionPopup />
+
+    <Header />
+
+    {/* Video Banner Section */}
       
       {/* Video Banner Section */}
       <section 
